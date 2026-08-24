@@ -1,0 +1,7 @@
+openai:
+  api-key: "${OPEN_ROUTER_API_KEY}"
+
+database:
+  host: "6543"
+  username: "postgres.fcgacmlnsaaupmjgoquk"
+  password: "Luyen@28042006"
